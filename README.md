@@ -1,5 +1,5 @@
 # About Me:
-A developer working with NLP, LLMs, GraphRAG, and AI Agents—interested in reading research papers and applying them to build practical, grounded AI systems.
+A developer working with NLP, LLMs, GraphRAG, and AI Agents interested in reading research papers and applying them to build practical, grounded AI systems.
 
 
 # Socials:
