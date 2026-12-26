@@ -1,5 +1,5 @@
 # About Me:
-A developer with a strong interest in researching papers on AI methods and tools, applying data analysis and academic thinking to solve complex problems, and building AI-integrated products.
+A developer working with NLP, LLMs, GraphRAG, and AI Agents—interested in reading research papers and applying them to build practical, grounded AI systems.
 
 
 # Socials:
