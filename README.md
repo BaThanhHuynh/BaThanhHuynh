@@ -2,7 +2,7 @@
 A developer with a strong interest in researching papers on AI methods and tools, applying data analysis and academic thinking to solve complex problems, and building AI-integrated products.
 
 
-## Socials:
+# Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/huynh.ba.thanh.135338) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huynh-ba-thanh-906b09298/) 
 
 # Tech Stack:
